@@ -1,4 +1,4 @@
-# Visual Grounding Integration Papers for MLLM Hallucination Reduction (2024-2025)
+# Visual Grounding Integration for MLLM Hallucination Reduction (2024-2025)
 ## Complete Reference List with URLs and BibTeX
 
 ---
